@@ -54,7 +54,7 @@ padding: 20px 10%;
 }
 
 .nav-btn, .primary-btn{
-    background-color: #ff6347;
+    background-color: #5565b0;
     color: #fff;
     padding: 10px 20px;
     border-radius: 5px;
@@ -90,7 +90,7 @@ padding: 20px 10%;
     background: linear-gradient(
         90deg,
         rgba(4, 7, 14, 0.95),
-        rgba(67, 91, 146, 0.55)
+        rgba(162, 172, 197, 0.55)
     );
 }
 
